@@ -1,0 +1,71 @@
+{% extends 'base.html' %} 
+
+{% load static %} 
+{%load i18n%}
+
+ 
+
+{% block title %}İletişim{% endblock %} 
+
+{% block page_description %} İletişim sayfa içeriği {% endblock %} 
+
+ 
+
+{% block extracss %}{% endblock %} 
+
+{% block content %} 
+
+<!--Contacts--> 
+
+<div class="container mt-4 mb-4"> 
+
+    <h2 class="mb-4">{% translate 'iletişim formu'%}</h2> 
+    {% if messages %}
+    {%for message in messages%}
+    <div class="alert alert-info">{{message}}</div>
+    {%endfor%}
+    {%endif%}
+
+    <form method="post" > 
+        {% csrf_token %}
+        <div class="mb-3"> 
+
+            <label for="fullName" class="form-label">{% translate 'ad soyad'%}</label> 
+
+            <input type="text" class="form-control" id="fullName" name="fullName" required> 
+
+        </div> 
+
+        <div class="mb-3"> 
+
+            <label for="phoneNumber" class="form-label">{% translate 'telefon'%}</label> 
+
+            <input type="tel" class="form-control" id="phoneNumber" name="phoneNumber" required> 
+
+        </div> 
+
+        <div class="mb-3"> 
+
+            <label for="email" class="form-label">{% translate 'e posta'%}</label> 
+
+            <input type="email" class="form-control" id="email" name="email" required> 
+
+        </div> 
+
+        <div class="mb-3"> 
+
+            <label for="message" class="form-label">{% translate 'mesaj'%}</label> 
+
+            <textarea class="form-control" id="message" name="message" rows="4" required></textarea> 
+
+        </div> 
+
+        <button type="submit" class="btn btn-primary">{% translate 'gönder'%}</button> 
+
+    </form> 
+
+</div> 
+
+<!--Contacts--> 
+
+{% endblock %} 

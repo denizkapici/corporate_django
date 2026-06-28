@@ -1,0 +1,26 @@
+[
+    {
+        "model":"tcore.page",
+        "pk":1,
+        "fields":{
+            "title_tr":"Sayfa 01",
+            "content_tr":"içerik 01",
+            "title_en":"Page 01",
+            "content_en":"Content 01",
+            "slug":"sayfa-01"
+        }
+
+    },
+        {
+        "model":"tcore.page",
+        "pk":2,
+        "fields":{
+            "title_tr":"Sayfa 02",
+            "content_tr":"içerik 02",
+            "title_en":"Page 02",
+            "content_en":"Content 02",
+            "slug":"sayfa-02"
+        }
+
+    }
+]
